@@ -1,0 +1,251 @@
+{
+  "reference": {
+    "passages": 12,
+    "core_p50_ms": {
+      "eager": {
+        "short": 67.76957750003021,
+        "medium": 99.9993160000372,
+        "long": 235.6403160000582
+      },
+      "hybrid": {
+        "short": 31.124251499988986,
+        "medium": 64.79804399998557,
+        "long": 132.60828250002987
+      }
+    },
+    "quality": {
+      "asr_model_revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "dnsmos_revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+      "dnsmos_model_sha256": "269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd",
+      "dnsmos_method": "P.835 regular calibration; 9.01 s windows, 1 s hop; repeat short clips; librosa soxr_hq 24-to-16 kHz",
+      "thresholds": {
+        "max_wer_delta": 0.0,
+        "max_cer_delta": 0.0,
+        "max_duration_delta_percent": 1.0,
+        "max_dnsmos_mean_ovrl_drop": 0.05
+      },
+      "eager_wer": 0.026143790849673203,
+      "triton_wer": 0.026143790849673203,
+      "eager_cer": 0.011308562197092083,
+      "triton_cer": 0.011308562197092083,
+      "wer_delta": 0.0,
+      "cer_delta": 0.0,
+      "max_abs_duration_delta_percent": 0.2865329512893977,
+      "eager_dnsmos": {
+        "sig": 3.680583619440188,
+        "bak": 4.2001364338069065,
+        "ovrl": 3.470651487319504
+      },
+      "triton_dnsmos": {
+        "sig": 3.619071300347091,
+        "bak": 4.199499660692829,
+        "ovrl": 3.405337695524411
+      },
+      "dnsmos_ovrl_delta": -0.06531379179509322,
+      "audio_checks_passed": true,
+      "passed": false
+    },
+    "sustained": {
+      "concurrency": 4,
+      "elapsed_seconds": 30.15073447099985,
+      "completed": 487,
+      "errors": 0,
+      "requests_per_second": 16.15217700478957,
+      "audio_seconds_per_second": 167.9146491396271,
+      "latency_ms": {
+        "p50": 219.40134700003,
+        "p95": 443.7184632001163,
+        "p99": 450.8702243999141,
+        "max": 474.9142230000416
+      }
+    },
+    "corpus_sha256": "81372dfd8f4ed9f4dbf342a4387639e73db2dac448e16127bc72dc5ec588e8e9"
+  },
+  "heldout": {
+    "passages": 24,
+    "core_p50_ms": {
+      "eager": {
+        "short": 68.45622349999303,
+        "medium": 109.57408100000521,
+        "long": 261.0770465000769
+      },
+      "hybrid": {
+        "short": 33.43774949996714,
+        "medium": 73.77297300001828,
+        "long": 143.06163049991483
+      }
+    },
+    "quality": {
+      "asr_model_revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "dnsmos_revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+      "dnsmos_model_sha256": "269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd",
+      "dnsmos_method": "P.835 regular calibration; 9.01 s windows, 1 s hop; repeat short clips; librosa soxr_hq 24-to-16 kHz",
+      "thresholds": {
+        "max_wer_delta": 0.0,
+        "max_cer_delta": 0.0,
+        "max_duration_delta_percent": 1.0,
+        "max_dnsmos_mean_ovrl_drop": 0.05
+      },
+      "eager_wer": 0.025604551920341393,
+      "triton_wer": 0.025604551920341393,
+      "eager_cer": 0.015546519971298732,
+      "triton_cer": 0.015546519971298732,
+      "wer_delta": 0.0,
+      "cer_delta": 0.0,
+      "max_abs_duration_delta_percent": 0.2538071065989911,
+      "eager_dnsmos": {
+        "sig": 3.711609521957038,
+        "bak": 4.210020264833865,
+        "ovrl": 3.504421974180351
+      },
+      "triton_dnsmos": {
+        "sig": 3.6265892214001316,
+        "bak": 4.2010668454735764,
+        "ovrl": 3.412373228901472
+      },
+      "dnsmos_ovrl_delta": -0.09204874527887874,
+      "audio_checks_passed": true,
+      "passed": false
+    },
+    "sustained": {
+      "concurrency": 4,
+      "elapsed_seconds": 30.465312305999987,
+      "completed": 456,
+      "errors": 0,
+      "requests_per_second": 14.967842621137127,
+      "audio_seconds_per_second": 168.34145497960162,
+      "latency_ms": {
+        "p50": 229.1599769999948,
+        "p95": 482.033168500152,
+        "p99": 494.11088054996526,
+        "max": 511.58917900011147
+      }
+    },
+    "corpus_sha256": "7a7a6e45429ae33222f5ebde896edd3bd0e858c1013a344e010a25c7a04846d9"
+  },
+  "configuration": {
+    "run_date": "2026-12-08",
+    "workers": 2,
+    "mps": true,
+    "workspace_mib": 4096,
+    "cpu_threads_per_session": 1,
+    "tokens_range": [
+      4,
+      500
+    ],
+    "duration_frames_range": [
+      4,
+      2000
+    ],
+    "sample_rate": 24000,
+    "voices": [
+      "af_heart",
+      "am_michael"
+    ],
+    "speed": 1.0,
+    "graph_dtype": "float32",
+    "lstm_execution": "CUDA/cuDNN",
+    "subgraph_execution": "TensorRT",
+    "base_image": "nvcr.io/nvidia/tritonserver:25.03-py3",
+    "base_image_digest": "sha256:517c069d37327883715bb548e5db52ebd5bead0faffb9add3f2eb8aa2b81a047",
+    "sources": {
+      "eager_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "onnx_revision": "4715915bc1a4af683ceb826a2d365d59ec666d13",
+      "onnx_sha256": "89abd5cc24130a0e3b9047a6c08ab4cde5bf5f83c92aacc02cffc0084fc3ebfa",
+      "asr_revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "dnsmos_revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+      "dnsmos_sha256": "269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd"
+    },
+    "execution": "Direct Docker container; loopback gRPC client",
+    "tested_source_commit": "0a63e1aa72a9589eb7da595c3693288d3d4adc76",
+    "container_memory_limit_bytes": 12884901888,
+    "container_cpu_quota": 4,
+    "shared_memory_bytes": 1073741824,
+    "cache_state": "Pinned public model/engine caches preseeded; fresh inference, benchmark, and quality outputs",
+    "validation": {
+      "unit_tests_passed": 11,
+      "ruff_check": true,
+      "ruff_format": true,
+      "shell_syntax": true
+    },
+    "image_config_digest": "sha256:18b335bc0045bb98d039c790d9b99f29c2febe351d18b6602d89731f386ebaf1",
+    "provider_verification": {
+      "checked_chunks": 3,
+      "all_audio_finite": true,
+      "stages": {
+        "predictor": {
+          "executed_provider_events": {
+            "TensorrtExecutionProvider": 21,
+            "CUDAExecutionProvider": 15
+          },
+          "engine_files": 6
+        },
+        "decoder": {
+          "executed_provider_events": {
+            "TensorrtExecutionProvider": 6,
+            "CUDAExecutionProvider": 3
+          },
+          "engine_files": 2
+        }
+      }
+    },
+    "dnsmos_provider_verification": {
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input": [
+        "N",
+        144160
+      ]
+    },
+    "runtime_packages": {
+      "torch": "2.7.0+cu128",
+      "onnxruntime-gpu": "1.22.0",
+      "onnx": "1.18.0",
+      "cupy-cuda12x": "13.4.1",
+      "kokoro": "0.9.4",
+      "misaki": "0.9.4",
+      "transformers": "4.51.3",
+      "tritonclient": "2.74.0"
+    },
+    "quality_packages": {
+      "numpy": "1.26.4",
+      "onnxruntime": "1.22.0",
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "av": "16.1.0",
+      "jiwer": "4.0.0",
+      "librosa": "0.11.0",
+      "scipy": "1.15.3",
+      "numba": "0.61.2",
+      "soxr": "1.2.0"
+    },
+    "source_files_sha256": {
+      "Dockerfile": "c2be912d26fa66e7f68f479edcfe075a014f37bcf24e76679fae7aa573c6a3d3",
+      "requirements.txt": "b13fbb67d065457561ac87abbbb0e5324627265ff726ad2ea9862ef9ecf3fe9e",
+      "app/entrypoint.sh": "344a7effb84f166c1cc24655e9644a7ac568e37304faff6f5a0e5c79471b487e",
+      "app/kokoro_triton/__init__.py": "33b3ff5c541b72d8dff41481bdf9761d13ef0f621306228ec36d9c8611e22ffa",
+      "app/kokoro_triton/audio_quality.py": "a62fc30248432b6055034e573fd29a36074b81d7de51d6fe282cb344c42bfc1d",
+      "app/kokoro_triton/benchmark.py": "8f8881ee08451a382318d9af1435c6b73ff7ed5bb7ea9b88a045b834bd869bc2",
+      "app/kokoro_triton/bootstrap.py": "72834ff1e75f03e33b2429461ea5a14631c37ebd1ce657aa8dca8a0366401ac4",
+      "app/kokoro_triton/cache.py": "e191a78257727c3eae5f2466461ce5a7bd3a6359f134d7ece47d4a9c2e721006",
+      "app/kokoro_triton/client.py": "81236d5ebb928695095e7b8f83cf1982ca71fb2c77e65fea528b2099696f30b7",
+      "app/kokoro_triton/contract.py": "e2ba93adb1de0c99bc6c6998b59b4ecb19f9cf05529230a84e6fca162f8a7367",
+      "app/kokoro_triton/graphs.py": "d3b15f8890ea33ff8b34436ded584b4c20155f900e19213b513e111cbe1195d7",
+      "app/kokoro_triton/prepare.py": "dc582d71977769e276db027fb57ab91ee2ddf21fe885c8faded0070b84fb821c",
+      "app/kokoro_triton/quality.py": "1b3e51191164c9bb58ea4c2a1ffd648ec9ac5c4c2a62948b3ddf2e72ea8b84b9",
+      "app/kokoro_triton/run_benchmarks.py": "0cae7ced550f11aa4ad3ce9a8e6431e3e5a9bb7ef0c001b420106da40a9bdca7",
+      "app/kokoro_triton/runtime.py": "2ee27b8ffd7a7429f7c9c7914315797ac50152c96e1b350223fa5de7ea2a984a",
+      "app/kokoro_triton/settings.py": "11ee11c165441c807f82231f0186f3d7bcd5fc1f446ae78728931f44ebf2519a",
+      "app/kokoro_triton/triton_model.py": "832909c2d5ae1c1cb4a455bd9f2618c796cf3aaf55541bd3d2e8a9a94c754e4d",
+      "app/texts.json": "81372dfd8f4ed9f4dbf342a4387639e73db2dac448e16127bc72dc5ec588e8e9",
+      "app/accuracy-texts.json": "7a7a6e45429ae33222f5ebde896edd3bd0e858c1013a344e010a25c7a04846d9"
+    },
+    "quality_gates": {
+      "max_wer_delta": 0.0,
+      "max_cer_delta": 0.0,
+      "max_duration_delta_percent": 1.0,
+      "max_dnsmos_mean_ovrl_drop": 0.05
+    }
+  }
+}

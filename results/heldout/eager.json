@@ -1,0 +1,1791 @@
+{
+  "backend": "eager",
+  "mode": "latency",
+  "sample_rate": 24000,
+  "eager_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "cases": [
+    {
+      "case": 100,
+      "chunk": 0,
+      "length": "short",
+      "voice": "af_heart",
+      "tokens": 44
+    },
+    {
+      "case": 101,
+      "chunk": 0,
+      "length": "short",
+      "voice": "am_michael",
+      "tokens": 45
+    },
+    {
+      "case": 102,
+      "chunk": 0,
+      "length": "short",
+      "voice": "af_heart",
+      "tokens": 46
+    },
+    {
+      "case": 103,
+      "chunk": 0,
+      "length": "short",
+      "voice": "am_michael",
+      "tokens": 54
+    },
+    {
+      "case": 104,
+      "chunk": 0,
+      "length": "short",
+      "voice": "af_heart",
+      "tokens": 52
+    },
+    {
+      "case": 105,
+      "chunk": 0,
+      "length": "short",
+      "voice": "am_michael",
+      "tokens": 54
+    },
+    {
+      "case": 106,
+      "chunk": 0,
+      "length": "short",
+      "voice": "af_heart",
+      "tokens": 47
+    },
+    {
+      "case": 107,
+      "chunk": 0,
+      "length": "short",
+      "voice": "am_michael",
+      "tokens": 56
+    },
+    {
+      "case": 108,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "af_heart",
+      "tokens": 138
+    },
+    {
+      "case": 109,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "am_michael",
+      "tokens": 147
+    },
+    {
+      "case": 110,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "af_heart",
+      "tokens": 134
+    },
+    {
+      "case": 111,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "am_michael",
+      "tokens": 145
+    },
+    {
+      "case": 112,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "af_heart",
+      "tokens": 141
+    },
+    {
+      "case": 113,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "am_michael",
+      "tokens": 145
+    },
+    {
+      "case": 114,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "af_heart",
+      "tokens": 148
+    },
+    {
+      "case": 115,
+      "chunk": 0,
+      "length": "medium",
+      "voice": "am_michael",
+      "tokens": 142
+    },
+    {
+      "case": 116,
+      "chunk": 0,
+      "length": "long",
+      "voice": "af_heart",
+      "tokens": 330
+    },
+    {
+      "case": 117,
+      "chunk": 0,
+      "length": "long",
+      "voice": "am_michael",
+      "tokens": 316
+    },
+    {
+      "case": 118,
+      "chunk": 0,
+      "length": "long",
+      "voice": "af_heart",
+      "tokens": 328
+    },
+    {
+      "case": 119,
+      "chunk": 0,
+      "length": "long",
+      "voice": "am_michael",
+      "tokens": 331
+    },
+    {
+      "case": 120,
+      "chunk": 0,
+      "length": "long",
+      "voice": "af_heart",
+      "tokens": 337
+    },
+    {
+      "case": 121,
+      "chunk": 0,
+      "length": "long",
+      "voice": "am_michael",
+      "tokens": 367
+    },
+    {
+      "case": 122,
+      "chunk": 0,
+      "length": "long",
+      "voice": "af_heart",
+      "tokens": 349
+    },
+    {
+      "case": 123,
+      "chunk": 0,
+      "length": "long",
+      "voice": "am_michael",
+      "tokens": 313
+    }
+  ],
+  "measurements": [
+    {
+      "concurrency": 1,
+      "elapsed_seconds": 28.258568058000037,
+      "completed": 192,
+      "errors": 0,
+      "requests_per_second": 6.794399475795255,
+      "audio_seconds_per_second": 76.4086841048808,
+      "latency_ms": {
+        "p50": 109.57408100000521,
+        "p95": 280.45294379995767,
+        "p99": 298.673454199909,
+        "max": 300.19306300005155
+      },
+      "raw": [
+        {
+          "input": 0,
+          "latency_ms": 77.03211500006546,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 0,
+          "latency_ms": 87.0775240000512,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 0,
+          "latency_ms": 72.6073749999614,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 0,
+          "latency_ms": 65.88320700006989,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 0,
+          "latency_ms": 66.93806799989943,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 0,
+          "latency_ms": 65.84807399985948,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 0,
+          "latency_ms": 66.3714299998901,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 0,
+          "latency_ms": 72.04515700004777,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 67.7829680000741,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 66.4949549998255,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 66.3275199999589,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 66.02111999995941,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 66.48128300003009,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 68.0320930000562,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 69.14206500005093,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 1,
+          "latency_ms": 71.2859060001847,
+          "audio_seconds": 3.175,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 71.77086100000452,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 70.10836499989637,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 70.07296400001906,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 68.14132599993172,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 67.90722599998844,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 69.03808499987463,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 69.28324499995142,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 2,
+          "latency_ms": 68.41090800003258,
+          "audio_seconds": 2.875,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 69.20866599989495,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 69.44182799998089,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 69.01115100004063,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 70.99707800011856,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 71.65839499998583,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 71.26954799991836,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 71.27945599995655,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 3,
+          "latency_ms": 71.34643599988522,
+          "audio_seconds": 3.85,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 69.78761699997449,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 68.1380389999049,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 67.99425899998823,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 68.0333289999453,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 72.05087100010132,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 69.9831079998603,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 68.21591600009924,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 4,
+          "latency_ms": 68.70786700005738,
+          "audio_seconds": 3.475,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 68.94423399990046,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 68.50153899995348,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 68.07047500001318,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 67.82639100015331,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 67.70380800003295,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 66.89689399991039,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 67.11388399980933,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 5,
+          "latency_ms": 67.8079260001141,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 64.90989300004912,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 64.95740800005478,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 64.80523999994148,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 64.81092400008492,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 64.6326290000161,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 64.32702100005372,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 65.57759999986956,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 6,
+          "latency_ms": 66.70470199992451,
+          "audio_seconds": 3.05,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 68.24238099989088,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 68.90178100002231,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 68.68383500000164,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 73.66844100010894,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 72.79921400004241,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 72.81238699988535,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 73.31428499992398,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 7,
+          "latency_ms": 71.58004099983373,
+          "audio_seconds": 4.1,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 100.09100900015255,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 128.54798300008952,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 99.77204999995593,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 103.52916199985884,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 101.9627370001217,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 99.24468500003059,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 103.17411300002277,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 8,
+          "latency_ms": 98.78646399988611,
+          "audio_seconds": 8.675,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 109.58906799987744,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 110.22372000002179,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 112.25201499996729,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 113.24554099996931,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 111.03289600009703,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 112.65007800011517,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 111.86205699982565,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 9,
+          "latency_ms": 109.55909400013297,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 96.53993400002037,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 96.55006699995283,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 96.49889499996789,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 100.08286700008284,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 97.30242399996314,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 96.70779400016727,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 97.09367400000701,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 10,
+          "latency_ms": 97.34184499984622,
+          "audio_seconds": 8.425,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 107.77470299990455,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 109.67079600004581,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 109.73791700007496,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 113.31477199996698,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 109.38669500001197,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 109.32946200000515,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 108.8393410000208,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 11,
+          "latency_ms": 112.62733399985336,
+          "audio_seconds": 9.75,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 100.701005000019,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 100.08983900002022,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 100.01120900005844,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 99.12623100012752,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 134.1581489998589,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 99.63903099992422,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 100.66976299981434,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 12,
+          "latency_ms": 103.36422900013531,
+          "audio_seconds": 8.7,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 112.81511800007138,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 117.45635300007962,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 113.458423000111,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 113.48592200010899,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 112.13506500007497,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 147.48630600001889,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 113.55423800000608,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 13,
+          "latency_ms": 118.7528680000014,
+          "audio_seconds": 10.1,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 115.0226009999642,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 109.61431400005495,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 107.42498800004796,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 106.14147699993737,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 105.09384500005581,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 111.15404000020135,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 132.33798900000693,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 14,
+          "latency_ms": 105.31483900012972,
+          "audio_seconds": 9.35,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 110.50238600000739,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 109.74606499985384,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 108.84469799998442,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 110.73812899985569,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 110.37460600005033,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 110.89275299991641,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 110.08827900013785,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 15,
+          "latency_ms": 112.67426499989597,
+          "audio_seconds": 9.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 248.9258030000201,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 247.92600699993272,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 250.5362460001379,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 247.89472699990256,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 247.106679999888,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 250.01377000012326,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 248.99525599994377,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 16,
+          "latency_ms": 249.04970800002957,
+          "audio_seconds": 19.85,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 261.6220190000149,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 260.9791390000282,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 260.21907799986366,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 260.8488070000021,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 261.1749540001256,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 261.38121899998623,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 263.257527000178,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 17,
+          "latency_ms": 264.2174549998799,
+          "audio_seconds": 21.125,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 241.99253999995562,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 272.9067949999262,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 246.42216199981704,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 241.99582300002476,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 243.77784300008898,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 240.5755049999243,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 240.99281799999517,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 18,
+          "latency_ms": 239.60059499995623,
+          "audio_seconds": 19.175,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 274.70885100001396,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 275.49881099980666,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 280.7794590000867,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 278.32597900010114,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 275.1158910000413,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 276.5569359999063,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 275.8870919999481,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 19,
+          "latency_ms": 280.1857949998521,
+          "audio_seconds": 22.25,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 250.48717799995757,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 249.83315800000128,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 250.7821409999451,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 270.79123399994387,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 250.53085300010025,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 251.3724389998515,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 249.9323759998333,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 20,
+          "latency_ms": 253.01542700003665,
+          "audio_seconds": 20.0,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 298.4615129998929,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 298.5816559998966,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 296.88372999999046,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 300.19306300005155,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 297.80801900005827,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 297.52219100009825,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 299.601636000034,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 21,
+          "latency_ms": 297.3081939999247,
+          "audio_seconds": 23.8,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 264.61807400005455,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 265.1814129999366,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 264.24271799987764,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 264.6398730000783,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 263.4160840000277,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 265.2434340000127,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 268.2707339999979,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 22,
+          "latency_ms": 265.47338299997136,
+          "audio_seconds": 21.075,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 254.61123400009456,
+          "audio_seconds": 20.525,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 255.823762999853,
+          "audio_seconds": 20.525,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 258.491432000028,
+          "audio_seconds": 20.525,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 257.8094749999309,
+          "audio_seconds": 20.525,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 291.0954080000465,
+          "audio_seconds": 20.525,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 257.9534340000009,
+          "audio_seconds": 20.525,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 254.11304899989773,
+          "audio_seconds": 20.525,
+          "error": null
+        },
+        {
+          "input": 23,
+          "latency_ms": 255.02818299992214,
+          "audio_seconds": 20.525,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "timing": "prepared tensors to complete host audio; Triton includes RPC and queueing",
+  "core_p50_ms": {
+    "short": 68.45622349999303,
+    "medium": 109.57408100000521,
+    "long": 261.0770465000769
+  },
+  "text_to_audio_raw": [
+    {
+      "case": 100,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 72.40540700013298
+    },
+    {
+      "case": 100,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 69.7012419998373
+    },
+    {
+      "case": 100,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 69.36698100003014
+    },
+    {
+      "case": 101,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 71.71450999999252
+    },
+    {
+      "case": 101,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 69.89372199996069
+    },
+    {
+      "case": 101,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 70.07456199994522
+    },
+    {
+      "case": 102,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 70.38170900000296
+    },
+    {
+      "case": 102,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 69.85333199986599
+    },
+    {
+      "case": 102,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 71.05165899997701
+    },
+    {
+      "case": 103,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 72.25621399993543
+    },
+    {
+      "case": 103,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 74.28690799997639
+    },
+    {
+      "case": 103,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 74.29726700001993
+    },
+    {
+      "case": 104,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 72.73441400002412
+    },
+    {
+      "case": 104,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 72.3528549999628
+    },
+    {
+      "case": 104,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 72.09888400007003
+    },
+    {
+      "case": 105,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 71.6457679998257
+    },
+    {
+      "case": 105,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 71.87708899982681
+    },
+    {
+      "case": 105,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 71.61700699998619
+    },
+    {
+      "case": 106,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 69.64602399989417
+    },
+    {
+      "case": 106,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 69.57917099998667
+    },
+    {
+      "case": 106,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 73.33489500001633
+    },
+    {
+      "case": 107,
+      "length": "short",
+      "rep": 0,
+      "latency_ms": 73.40125099995021
+    },
+    {
+      "case": 107,
+      "length": "short",
+      "rep": 1,
+      "latency_ms": 72.2878420001507
+    },
+    {
+      "case": 107,
+      "length": "short",
+      "rep": 2,
+      "latency_ms": 72.42718299994522
+    },
+    {
+      "case": 108,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 104.73447900017163
+    },
+    {
+      "case": 108,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 104.49773300001652
+    },
+    {
+      "case": 108,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 136.56202400011352
+    },
+    {
+      "case": 109,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 116.8288379999467
+    },
+    {
+      "case": 109,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 131.03113300007863
+    },
+    {
+      "case": 109,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 125.67638900009115
+    },
+    {
+      "case": 110,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 99.8376919999373
+    },
+    {
+      "case": 110,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 99.61352999994233
+    },
+    {
+      "case": 110,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 99.96340900011091
+    },
+    {
+      "case": 111,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 111.25821100017674
+    },
+    {
+      "case": 111,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 111.27433900014694
+    },
+    {
+      "case": 111,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 114.97231099997407
+    },
+    {
+      "case": 112,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 104.09375099993667
+    },
+    {
+      "case": 112,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 103.64113900004668
+    },
+    {
+      "case": 112,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 103.75159600016559
+    },
+    {
+      "case": 113,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 116.12575000003744
+    },
+    {
+      "case": 113,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 117.25737800020397
+    },
+    {
+      "case": 113,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 120.67140499993911
+    },
+    {
+      "case": 114,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 110.22766600012801
+    },
+    {
+      "case": 114,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 110.28297400002884
+    },
+    {
+      "case": 114,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 110.34517699999924
+    },
+    {
+      "case": 115,
+      "length": "medium",
+      "rep": 0,
+      "latency_ms": 113.35419300007743
+    },
+    {
+      "case": 115,
+      "length": "medium",
+      "rep": 1,
+      "latency_ms": 114.44783899992217
+    },
+    {
+      "case": 115,
+      "length": "medium",
+      "rep": 2,
+      "latency_ms": 116.17888000000676
+    },
+    {
+      "case": 116,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 253.6282940000092
+    },
+    {
+      "case": 116,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 253.51853899996968
+    },
+    {
+      "case": 116,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 255.57457700006125
+    },
+    {
+      "case": 117,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 267.81561200004944
+    },
+    {
+      "case": 117,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 266.0329409998212
+    },
+    {
+      "case": 117,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 266.53614900010325
+    },
+    {
+      "case": 118,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 246.2238680000155
+    },
+    {
+      "case": 118,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 246.89604300010615
+    },
+    {
+      "case": 118,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 249.84326699996018
+    },
+    {
+      "case": 119,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 285.05773400002
+    },
+    {
+      "case": 119,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 283.6718150001616
+    },
+    {
+      "case": 119,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 283.35323099986454
+    },
+    {
+      "case": 120,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 259.3182519999573
+    },
+    {
+      "case": 120,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 258.51260099989304
+    },
+    {
+      "case": 120,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 258.54548699999214
+    },
+    {
+      "case": 121,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 303.34535199995116
+    },
+    {
+      "case": 121,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 303.9048499999808
+    },
+    {
+      "case": 121,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 305.3341749998708
+    },
+    {
+      "case": 122,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 272.6785510001264
+    },
+    {
+      "case": 122,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 271.4369860000261
+    },
+    {
+      "case": 122,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 273.5700769999312
+    },
+    {
+      "case": 123,
+      "length": "long",
+      "rep": 0,
+      "latency_ms": 296.9762580000861
+    },
+    {
+      "case": 123,
+      "length": "long",
+      "rep": 1,
+      "latency_ms": 270.57058699983827
+    },
+    {
+      "case": 123,
+      "length": "long",
+      "rep": 2,
+      "latency_ms": 283.6319810000987
+    }
+  ],
+  "text_to_audio_p50_ms": {
+    "short": 71.79579949990966,
+    "medium": 111.26627500016184,
+    "long": 269.19309949994386
+  }
+}

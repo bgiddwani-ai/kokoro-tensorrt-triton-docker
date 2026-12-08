@@ -4,7 +4,7 @@
 
 This serves 24 kHz speech with TensorRT subgraphs, CUDA/cuDNN LSTMs, two Triton workers and MPS. It also contains the eager baseline, load client, Whisper WER/CER scorer and DNSMOS P.835 audio-quality checks.
 
-You need a Linux x86_64 GPU host, Docker with NVIDIA Container Toolkit, a driver compatible with CUDA 12.8, one dedicated full NVIDIA GPU (compute capability 7.5+), at least four CPU cores, 16 GB host RAM and about 60 GB free disk. All paths below are container paths, Docker volume names, or relative to your checkout.
+You need a Linux x86_64 GPU host, Docker with NVIDIA Container Toolkit, a driver compatible with CUDA 12.8, one dedicated full NVIDIA GPU (compute capability 7.5+), at least four CPU cores, 16 GB host RAM and about 80 GB free disk for the build, image and cache. All paths below are container paths, Docker volume names, or relative to your checkout.
 
 ## 1. Build
 
@@ -53,7 +53,27 @@ docker cp kokoro:/data/accuracy-heldout ./accuracy-output
 
 ## Measured results
 
-Fresh direct-container measurements and an offline HTML report will be recorded here after the run. No previous deployment measurements are used as Docker results.
+Measured directly in Docker on 2026-12-08 using the commands above.
+
+| Complete-audio model p50 | Eager | TensorRT + CUDA | Speedup |
+| --- | ---: | ---: | ---: |
+| Short | 67.77 ms | 31.12 ms | 2.18× |
+| Medium | 100.00 ms | 64.80 ms | 1.54× |
+| Long | 235.64 ms | 132.61 ms | 1.78× |
+
+The 12-passage corpus sustained **16.15 requests/s**, **167.91 audio-seconds/s**, and **443.72 ms p95** across 487 requests at concurrency 4. The additional corpus sustained **14.97 requests/s** across 456 requests. Both 960-request concurrency sweeps and both sustained runs completed with zero errors. Timing uses a client inside the container and excludes external network latency.
+
+| Corpus | WER eager → served | CER eager → served | DNSMOS OVRL eager → served | Combined gate |
+| --- | ---: | ---: | ---: | --- |
+| 12 fixed passages | 2.614% → 2.614% | 1.131% → 1.131% | 3.4707 → 3.4053 | FAIL |
+| 24 additional passages | 2.560% → 2.560% | 1.555% → 1.555% | 3.5044 → 3.4124 | FAIL |
+
+Combined quality gates: reference: FAIL, heldout: FAIL. The report separates the signed WER/CER deltas from DNSMOS OVRL deltas. A failed quality gate makes the benchmark command return a nonzero exit status; all measured JSON and WAVs remain available. WER/CER did not increase on either corpus. The DNSMOS OVRL decrease exceeded the declared allowance; listen to the paired samples when assessing this quality tradeoff.
+
+- [HTML performance and audio-quality report](results/benchmark_report.html) — download/open offline; includes all 36 paired transcripts, exact deltas, signal metrics, and six playable listening samples.
+- [Summary JSON](results/summary.json) · [Matrix CSV](results/matrix.csv) · [Raw results and configuration](results/)
+
+Eager model timing starts with GPU tensors; hybrid includes input marshalling. All timings end at complete host audio. Engines were warm; performance varies by hardware. Infrastructure/device identifiers are omitted.
 
 Accuracy gates are declared before scoring: signed served-minus-eager WER/CER deltas ≤ 0, maximum absolute duration change ≤ 1%, mean DNSMOS OVRL drop ≤ 0.05, finite nonempty 24 kHz mono audio, no samples at or above full scale, RMS above −60 dBFS, and fewer than 90% silent 20 ms frames (threshold −50 dBFS). DNSMOS is a prediction developed for noise-suppression assessment; it is not a human listening score or proof of naturalness, speaker identity, or prosody. See [NOTICE](NOTICE) for the pinned upstream scorer and attribution.
 

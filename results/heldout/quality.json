@@ -1,0 +1,1020 @@
+{
+  "summary": {
+    "asr_model_revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "dnsmos_revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+    "dnsmos_model_sha256": "269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd",
+    "dnsmos_method": "P.835 regular calibration; 9.01 s windows, 1 s hop; repeat short clips; librosa soxr_hq 24-to-16 kHz",
+    "thresholds": {
+      "max_wer_delta": 0.0,
+      "max_cer_delta": 0.0,
+      "max_duration_delta_percent": 1.0,
+      "max_dnsmos_mean_ovrl_drop": 0.05
+    },
+    "eager_wer": 0.025604551920341393,
+    "triton_wer": 0.025604551920341393,
+    "eager_cer": 0.015546519971298732,
+    "triton_cer": 0.015546519971298732,
+    "wer_delta": 0.0,
+    "cer_delta": 0.0,
+    "max_abs_duration_delta_percent": 0.2538071065989911,
+    "eager_dnsmos": {
+      "sig": 3.711609521957038,
+      "bak": 4.210020264833865,
+      "ovrl": 3.504421974180351
+    },
+    "triton_dnsmos": {
+      "sig": 3.6265892214001316,
+      "bak": 4.2010668454735764,
+      "ovrl": 3.412373228901472
+    },
+    "dnsmos_ovrl_delta": -0.09204874527887874,
+    "audio_checks_passed": true,
+    "passed": false
+  },
+  "cases": [
+    {
+      "case": 100,
+      "reference": "Please send fifteen tickets, not fifty.",
+      "eager": {
+        "seconds": 2.875,
+        "peak": 0.36743849515914917,
+        "rms": 0.049277831532756555,
+        "rms_dbfs": -26.146968230378548,
+        "dc_offset": 1.8422149878460914e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3194444444444444,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.676167211027227,
+          "bak": 4.211565578368379,
+          "ovrl": 3.4807496822762563,
+          "windows": 2
+        },
+        "transcript": "Please send 15 tickets, not 50."
+      },
+      "triton": {
+        "seconds": 2.875,
+        "peak": 0.34871119260787964,
+        "rms": 0.05484615493295146,
+        "rms_dbfs": -25.217076276985186,
+        "dc_offset": 0.015519250184297562,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2986111111111111,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.647881302454055,
+          "bak": 4.190685591523869,
+          "ovrl": 3.44414166721047,
+          "windows": 2
+        },
+        "transcript": "Please send 15 tickets, not 50."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 101,
+      "reference": "Did you book the blue room or the green room?",
+      "eager": {
+        "seconds": 3.175,
+        "peak": 0.6512215733528137,
+        "rms": 0.044223492017737114,
+        "rms_dbfs": -27.086939344528204,
+        "dc_offset": 1.818346936488524e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3584905660377358,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6504286238690433,
+          "bak": 4.181311543408241,
+          "ovrl": 3.4563858124915234,
+          "windows": 3
+        },
+        "transcript": "Did you book the blue room or the green room?"
+      },
+      "triton": {
+        "seconds": 3.175,
+        "peak": 0.5701515674591064,
+        "rms": 0.051077332480595795,
+        "rms_dbfs": -25.835435837885914,
+        "dc_offset": 0.0169913861900568,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3333333333333333,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.4294813432757962,
+          "bak": 4.183336529841783,
+          "ovrl": 3.2289084267759107,
+          "windows": 3
+        },
+        "transcript": "Did you book the blue room or the green room?"
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 102,
+      "reference": "The parcel weighs three and a half kilograms.",
+      "eager": {
+        "seconds": 2.875,
+        "peak": 0.45773229002952576,
+        "rms": 0.045808867615438814,
+        "rms_dbfs": -26.781008874997738,
+        "dc_offset": 1.2927285979458247e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3055555555555556,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.596819958075436,
+          "bak": 4.109451526302093,
+          "ovrl": 3.325189858736983,
+          "windows": 2
+        },
+        "transcript": "The parcel weighs three and a half kilograms."
+      },
+      "triton": {
+        "seconds": 2.875,
+        "peak": 0.4297216236591339,
+        "rms": 0.05176027642247332,
+        "rms_dbfs": -25.72006826022055,
+        "dc_offset": 0.016377290710806847,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2986111111111111,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.5531266322558492,
+          "bak": 4.08124450605205,
+          "ovrl": 3.26868968722122,
+          "windows": 2
+        },
+        "transcript": "The parcel weighs three and a half kilograms."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 103,
+      "reference": "Your refund should arrive within seven working days.",
+      "eager": {
+        "seconds": 3.85,
+        "peak": 0.41274094581604004,
+        "rms": 0.03874291289112054,
+        "rms_dbfs": -28.236154598005548,
+        "dc_offset": 1.90798473340692e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.29533678756476683,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6156208681126785,
+          "bak": 4.097807461923004,
+          "ovrl": 3.3099455124297203,
+          "windows": 6
+        },
+        "transcript": "Your refund should arrive within seven working days."
+      },
+      "triton": {
+        "seconds": 3.85,
+        "peak": 0.3822770118713379,
+        "rms": 0.04535635806889313,
+        "rms_dbfs": -26.86723649591955,
+        "dc_offset": 0.016536861658096313,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.29015544041450775,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.4128268675686315,
+          "bak": 4.136033194965671,
+          "ovrl": 3.159137410251826,
+          "windows": 6
+        },
+        "transcript": "Your refund should arrive within seven working days."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 104,
+      "reference": "Aarav and Meera are travelling from Pune to Chennai.",
+      "eager": {
+        "seconds": 3.475,
+        "peak": 0.3648366630077362,
+        "rms": 0.04577086366788258,
+        "rms_dbfs": -26.788217852543475,
+        "dc_offset": 4.738564257422695e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3218390804597701,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6925292799770095,
+          "bak": 4.221281385596775,
+          "ovrl": 3.504786474789106,
+          "windows": 4
+        },
+        "transcript": "Arav and Mira are traveling from Pune to Chennai."
+      },
+      "triton": {
+        "seconds": 3.475,
+        "peak": 0.3366585373878479,
+        "rms": 0.05243209490525414,
+        "rms_dbfs": -25.608055797235636,
+        "dc_offset": 0.017269043251872063,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3103448275862069,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6508485356107103,
+          "bak": 4.199683226847786,
+          "ovrl": 3.4426181289141184,
+          "windows": 4
+        },
+        "transcript": "Arav and Mira are traveling from Pune to Chennai."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 105,
+      "reference": "Turn left after the pharmacy, then cross the bridge.",
+      "eager": {
+        "seconds": 4.1,
+        "peak": 0.30329328775405884,
+        "rms": 0.04085570098933519,
+        "rms_dbfs": -27.774946672247975,
+        "dc_offset": 3.241586091462523e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.33170731707317075,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6964254942023294,
+          "bak": 4.213667552828092,
+          "ovrl": 3.4675824194176843,
+          "windows": 7
+        },
+        "transcript": "Turn left after the pharmacy, then cross the bridge."
+      },
+      "triton": {
+        "seconds": 4.1,
+        "peak": 0.26992613077163696,
+        "rms": 0.047596487754127496,
+        "rms_dbfs": -26.448501872178163,
+        "dc_offset": 0.016054797917604446,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.32195121951219513,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.553840573564607,
+          "bak": 4.1913622594779465,
+          "ovrl": 3.3158703354311867,
+          "windows": 7
+        },
+        "transcript": "Turn left after the pharmacy, then cross the bridge."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 106,
+      "reference": "She whispered, Are you sure this is the right key?",
+      "eager": {
+        "seconds": 3.05,
+        "peak": 0.5183808207511902,
+        "rms": 0.04760489064806003,
+        "rms_dbfs": -26.44696856224604,
+        "dc_offset": 1.4612982340622693e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3660130718954248,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.611677228904228,
+          "bak": 4.176086715896239,
+          "ovrl": 3.3936308784053466,
+          "windows": 3
+        },
+        "transcript": "She whispered, are you sure this is the right key?"
+      },
+      "triton": {
+        "seconds": 3.05,
+        "peak": 0.48019805550575256,
+        "rms": 0.054266078850678225,
+        "rms_dbfs": -25.309431169308514,
+        "dc_offset": 0.01602974347770214,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.35294117647058826,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.5405688813317457,
+          "bak": 4.15217108949836,
+          "ovrl": 3.3087854252099755,
+          "windows": 3
+        },
+        "transcript": "She whispered, are you sure this is the right key?"
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 107,
+      "reference": "Neither the red switch nor the black switch is connected.",
+      "eager": {
+        "seconds": 4.1,
+        "peak": 0.4064278304576874,
+        "rms": 0.04257228839770698,
+        "rms_dbfs": -27.417460089346605,
+        "dc_offset": 1.3935788956587203e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.36585365853658536,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.619864251496196,
+          "bak": 4.175959837004227,
+          "ovrl": 3.3904459626451113,
+          "windows": 7
+        },
+        "transcript": "Neither the red switch nor the black switch is connected."
+      },
+      "triton": {
+        "seconds": 4.1,
+        "peak": 0.28227096796035767,
+        "rms": 0.0486261970630297,
+        "rms_dbfs": -26.262593884442804,
+        "dc_offset": 0.016017276793718338,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.35121951219512193,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.523756655319883,
+          "bak": 4.162632974704587,
+          "ovrl": 3.2797338849347892,
+          "windows": 7
+        },
+        "transcript": "Neither the red switch nor the black switch is connected."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 108,
+      "reference": "The afternoon service to Edinburgh has been delayed by twenty minutes. Passengers with connecting tickets should speak to a member of staff.",
+      "eager": {
+        "seconds": 8.675,
+        "peak": 0.9277520775794983,
+        "rms": 0.051046838690669304,
+        "rms_dbfs": -25.840622968391493,
+        "dc_offset": 7.1452936936111655e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.26497695852534564,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6728119240701025,
+          "bak": 4.219232143167201,
+          "ovrl": 3.4806530894719754,
+          "windows": 8
+        },
+        "transcript": "The afternoon service to Edinburgh has been delayed by 20 minutes. Passengers with connecting tickets should speak to a member of staff."
+      },
+      "triton": {
+        "seconds": 8.675,
+        "peak": 0.7330472469329834,
+        "rms": 0.058306927428698724,
+        "rms_dbfs": -24.685596875547525,
+        "dc_offset": 0.01890190690755844,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2534562211981567,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6784522467378515,
+          "bak": 4.239593596395031,
+          "ovrl": 3.4893218218481,
+          "windows": 8
+        },
+        "transcript": "The afternoon service to Edinburgh has been delayed by 20 minutes. Passengers with connecting tickets should speak to a member of staff."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 109,
+      "reference": "We received your payment on Tuesday, but the bank has not confirmed the transfer. Please keep your receipt until the account balance is updated.",
+      "eager": {
+        "seconds": 9.75,
+        "peak": 0.3691287934780121,
+        "rms": 0.03928580575101607,
+        "rms_dbfs": -28.115286701148445,
+        "dc_offset": 1.1506688679219224e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.26639344262295084,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.827774158085882,
+          "bak": 4.248327310956406,
+          "ovrl": 3.6342367170203094,
+          "windows": 1
+        },
+        "transcript": "We received your payment on Tuesday, but the bank has not confirmed the transfer. Please keep your receipt until the account balance is updated."
+      },
+      "triton": {
+        "seconds": 9.75,
+        "peak": 0.3562195897102356,
+        "rms": 0.046133740786573445,
+        "rms_dbfs": -26.719626577854605,
+        "dc_offset": 0.017150236293673515,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.24385245901639344,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.669886402583415,
+          "bak": 4.212482723251436,
+          "ovrl": 3.4555463341161383,
+          "windows": 1
+        },
+        "transcript": "We received your payment on Tuesday, but the bank has not confirmed the transfer. Please keep your receipt until the account balance is updated."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 110,
+      "reference": "Before starting the experiment, label each bottle and write down the room temperature. Use a clean measuring spoon for every sample.",
+      "eager": {
+        "seconds": 8.425,
+        "peak": 0.46143627166748047,
+        "rms": 0.05069483417988069,
+        "rms_dbfs": -25.900725863224594,
+        "dc_offset": 5.572687769017648e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.26303317535545023,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.75776751443369,
+          "bak": 4.23729851559569,
+          "ovrl": 3.5600776625598103,
+          "windows": 7
+        },
+        "transcript": "Before starting the experiment, label each bottle and write down the room temperature. Use a clean measuring spoon for every sample."
+      },
+      "triton": {
+        "seconds": 8.425,
+        "peak": 0.4654831886291504,
+        "rms": 0.05860911181606388,
+        "rms_dbfs": -24.640697200521565,
+        "dc_offset": 0.019466249272227287,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.25355450236966826,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6719483889045934,
+          "bak": 4.218997212099761,
+          "ovrl": 3.4614885269293425,
+          "windows": 7
+        },
+        "transcript": "Before starting the experiment, label each bottle and write down the room temperature. Use a clean measuring spoon for every sample."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 111,
+      "reference": "The customer asked for a quiet table near the window. Although the restaurant was busy, the manager found a suitable place within a few minutes.",
+      "eager": {
+        "seconds": 9.75,
+        "peak": 0.6403307914733887,
+        "rms": 0.04212225440447124,
+        "rms_dbfs": -27.509767864061004,
+        "dc_offset": 6.79845834383741e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.24795081967213115,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.8124004683845127,
+          "bak": 4.257348000365039,
+          "ovrl": 3.617189761173989,
+          "windows": 1
+        },
+        "transcript": "The customer asked for a quiet table near the window. Although the restaurant was busy, the manager found a suitable place within a few minutes."
+      },
+      "triton": {
+        "seconds": 9.75,
+        "peak": 0.4565442204475403,
+        "rms": 0.04891229173351133,
+        "rms_dbfs": -26.211639765900653,
+        "dc_offset": 0.01756279170513153,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.24180327868852458,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.73941296102762,
+          "bak": 4.252991523009045,
+          "ovrl": 3.544302313313111,
+          "windows": 1
+        },
+        "transcript": "The customer asked for a quiet table near the window. Although the restaurant was busy, the manager found a suitable place within a few minutes."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 112,
+      "reference": "Ananya will collect the documents in Bengaluru tomorrow morning. Her colleague in Hyderabad will review the signed copies later in the week.",
+      "eager": {
+        "seconds": 8.7,
+        "peak": 0.32512450218200684,
+        "rms": 0.049966844120837156,
+        "rms_dbfs": -26.026361589970612,
+        "dc_offset": 9.734805644256994e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2597701149425287,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.712947257159222,
+          "bak": 4.25093435275362,
+          "ovrl": 3.539007710656288,
+          "windows": 8
+        },
+        "transcript": "Ananya will collect the documents in Bengaluru tomorrow morning. Her colleague in Hyderabad will review the signed copies later in the week."
+      },
+      "triton": {
+        "seconds": 8.7,
+        "peak": 0.40866348147392273,
+        "rms": 0.057830284048763246,
+        "rms_dbfs": -24.756893490774896,
+        "dc_offset": 0.02006087452173233,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2482758620689655,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6850730873602178,
+          "bak": 4.241743698987579,
+          "ovrl": 3.5048356468549087,
+          "windows": 8
+        },
+        "transcript": "Ananya will collect the documents in Bengaluru tomorrow morning. Her colleague in Hyderabad will review the signed copies later in the week."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 113,
+      "reference": "Would you prefer to reschedule the meeting, or should we send you a recording? Either option will include the notes and the revised project timetable.",
+      "eager": {
+        "seconds": 10.1,
+        "peak": 0.3931942582130432,
+        "rms": 0.040562459652653406,
+        "rms_dbfs": -27.837514356932967,
+        "dc_offset": 7.973627361934632e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2594059405940594,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.771462270827951,
+          "bak": 4.220867291776232,
+          "ovrl": 3.5735520636231057,
+          "windows": 1
+        },
+        "transcript": "Would you prefer to reschedule the meeting, or should we send you a recording? Either option will include the notes and the revised project timetable."
+      },
+      "triton": {
+        "seconds": 10.1,
+        "peak": 0.4328787624835968,
+        "rms": 0.047262173195458536,
+        "rms_dbfs": -26.50972625284723,
+        "dc_offset": 0.01743716560304165,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2495049504950495,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.729622247504209,
+          "bak": 4.255429743636655,
+          "ovrl": 3.546103799336866,
+          "windows": 1
+        },
+        "transcript": "Would you prefer to reschedule the meeting, or should we send you a recording? Either option will include the notes and the revised project timetable."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 114,
+      "reference": "The total is eighty six rupees and fifty paise. You can pay at the counter, request a digital receipt, and collect your order beside the entrance.",
+      "eager": {
+        "seconds": 9.35,
+        "peak": 0.5225242972373962,
+        "rms": 0.05097963388999414,
+        "rms_dbfs": -25.852065754787453,
+        "dc_offset": 1.4160188584355637e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.25213675213675213,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.765977006211975,
+          "bak": 4.241397342316747,
+          "ovrl": 3.5844548453431098,
+          "windows": 1
+        },
+        "transcript": "The total is 86 rupees and 50 paisa. You can pay at the counter, request a digital receipt, and collect your order beside the entrance."
+      },
+      "triton": {
+        "seconds": 9.35,
+        "peak": 0.4970453679561615,
+        "rms": 0.057985459199221864,
+        "rms_dbfs": -24.73361798435077,
+        "dc_offset": 0.018786652013659477,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.24358974358974358,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.679307321844132,
+          "bak": 4.228606408092475,
+          "ovrl": 3.479658471089424,
+          "windows": 1
+        },
+        "transcript": "The total is 86 rupees and 50 paisa. You can pay at the counter, request a digital receipt, and collect your order beside the entrance."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 115,
+      "reference": "The first button saves your changes, while the second closes the window. If the connection drops, wait until it returns before trying again.",
+      "eager": {
+        "seconds": 9.85,
+        "peak": 0.5894296765327454,
+        "rms": 0.04289200741820095,
+        "rms_dbfs": -27.352472551438577,
+        "dc_offset": 1.6922125723795034e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.26774847870182555,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.739652320348905,
+          "bak": 4.2141365686434655,
+          "ovrl": 3.5484108158291017,
+          "windows": 1
+        },
+        "transcript": "The first button saves your changes, while the second closes the window. If the connection drops, wait until it returns before trying again."
+      },
+      "triton": {
+        "seconds": 9.875,
+        "peak": 0.40881112217903137,
+        "rms": 0.049006884831864994,
+        "rms_dbfs": -26.194858058839227,
+        "dc_offset": 0.01713862642645836,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.25303643724696356,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.717490811386378,
+          "bak": 4.22032043916309,
+          "ovrl": 3.523023244448846,
+          "windows": 1
+        },
+        "transcript": "The first button saves your changes, while the second closes the window. If the connection drops, wait until it returns before trying again."
+      },
+      "duration_delta_percent": 0.2538071065989911
+    },
+    {
+      "case": 116,
+      "reference": "At the community garden, Leela showed the visitors how to plant herbs in shallow wooden boxes. She explained that the soil should stay damp without becoming waterlogged. The children chose mint and coriander for their first experiment. Before leaving, everyone wrote a label so they could recognise the young plants when they returned.",
+      "eager": {
+        "seconds": 19.85,
+        "peak": 0.5787935256958008,
+        "rms": 0.05172679638199779,
+        "rms_dbfs": -25.725688362111796,
+        "dc_offset": 5.932356089033419e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2255790533736153,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.697032807941425,
+          "bak": 4.209913111157682,
+          "ovrl": 3.4880855480602193,
+          "windows": 10
+        },
+        "transcript": "At the community garden, Lila showed the visitors how to plant herbs in shallow wooden boxes. She explained that the soil should stay damp without becoming waterlogged. The children chose mint and coriander for their first experiment. Before leaving, everyone wrote a label so they could recognize the young plants when they returned."
+      },
+      "triton": {
+        "seconds": 19.85,
+        "peak": 0.420662522315979,
+        "rms": 0.059421699448337896,
+        "rms_dbfs": -24.52109863244409,
+        "dc_offset": 0.020045289769768715,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.21148036253776434,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6882166687327214,
+          "bak": 4.218101999302417,
+          "ovrl": 3.4878368136944617,
+          "windows": 10
+        },
+        "transcript": "At the community garden, Lila showed the visitors how to plant herbs in shallow wooden boxes. She explained that the soil should stay damp without becoming waterlogged. The children chose mint and coriander for their first experiment. Before leaving, everyone wrote a label so they could recognize the young plants when they returned."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 117,
+      "reference": "During the rehearsal, the sound engineer noticed a faint echo near the back of the hall. He moved one microphone and asked the musicians to repeat the opening passage. This time, every instrument could be heard clearly. The team saved the settings and checked the recording once more before opening the doors to the audience.",
+      "eager": {
+        "seconds": 21.125,
+        "peak": 0.47304844856262207,
+        "rms": 0.0412235141285753,
+        "rms_dbfs": -27.6970997845677,
+        "dc_offset": 1.4293920685304329e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.23841059602649006,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7657562946293326,
+          "bak": 4.226675414860526,
+          "ovrl": 3.557247875614644,
+          "windows": 12
+        },
+        "transcript": "During the rehearsal, the sound engineer noticed a faint echo near the back of the hall. He moved one microphone and asked the musicians to repeat the opening passage. This time, every instrument could be heard clearly. The team saved the settings and checked the recording once more before opening the doors to the audience."
+      },
+      "triton": {
+        "seconds": 21.125,
+        "peak": 0.4529270529747009,
+        "rms": 0.04818472200475885,
+        "rms_dbfs": -26.34181284552362,
+        "dc_offset": 0.01796715147793293,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22232734153263956,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.628066947988192,
+          "bak": 4.204970021463503,
+          "ovrl": 3.3985779078828036,
+          "windows": 12
+        },
+        "transcript": "During the rehearsal, the sound engineer noticed a faint echo near the back of the hall. He moved one microphone and asked the musicians to repeat the opening passage. This time, every instrument could be heard clearly. The team saved the settings and checked the recording once more before opening the doors to the audience."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 118,
+      "reference": "The family arrived at the station earlier than expected, leaving enough time for breakfast. Their youngest daughter watched the departure board while her brother carried the bags. When the platform number appeared, they followed the signs through the covered walkway. A member of staff helped them find seats together near the middle of the train.",
+      "eager": {
+        "seconds": 19.175,
+        "peak": 0.4577382802963257,
+        "rms": 0.052348756676253945,
+        "rms_dbfs": -25.6218725738974,
+        "dc_offset": 8.057933882810175e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22523461939520334,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.720994393795884,
+          "bak": 4.231571712763468,
+          "ovrl": 3.5286197007385227,
+          "windows": 10
+        },
+        "transcript": "The family arrived at the station earlier than expected, leaving enough time for breakfast. Their youngest daughter watched the departure board while her brother carried the bags. When the platform number appeared, they followed the signs through the covered walkway. A member of staff helped them find seats together near the middle of the train."
+      },
+      "triton": {
+        "seconds": 19.175,
+        "peak": 0.4817202687263489,
+        "rms": 0.06018047018776652,
+        "rms_dbfs": -24.410888469122234,
+        "dc_offset": 0.02018064260482788,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.21793534932221065,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7250473277439085,
+          "bak": 4.241457517860533,
+          "ovrl": 3.535569232638424,
+          "windows": 10
+        },
+        "transcript": "The family arrived at the station earlier than expected, leaving enough time for breakfast. Their youngest daughter watched the departure board while her brother carried the bags. When the platform number appeared, they followed the signs through the covered walkway. A member of staff helped them find seats together near the middle of the train."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 119,
+      "reference": "The support team reviewed two reports that looked almost identical. In the first case, the customer had entered the wrong delivery date. In the second, the correct date had been changed after the order was confirmed. Keeping those details separate helped the team explain the problem clearly and choose the right solution for each customer.",
+      "eager": {
+        "seconds": 22.25,
+        "peak": 0.5595455169677734,
+        "rms": 0.041329436995612395,
+        "rms_dbfs": -27.67481021585832,
+        "dc_offset": 9.360117473988794e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.24348607367475292,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7805910047226616,
+          "bak": 4.229642266368062,
+          "ovrl": 3.580610969286697,
+          "windows": 13
+        },
+        "transcript": "The support team reviewed two reports that looked almost identical. In the first case, the customer had entered the wrong delivery date. In the second, the correct date had been changed after the order was confirmed. Keeping those details separate helped the team explain the problem clearly and choose the right solution for each customer."
+      },
+      "triton": {
+        "seconds": 22.25,
+        "peak": 0.4590624272823334,
+        "rms": 0.047941651212322925,
+        "rms_dbfs": -26.38574024040245,
+        "dc_offset": 0.017558706924319267,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22821203953279426,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.61682359660413,
+          "bak": 4.204755900592013,
+          "ovrl": 3.412406166550468,
+          "windows": 13
+        },
+        "transcript": "The support team reviewed two reports that looked almost identical. In the first case, the customer had entered the wrong delivery date. In the second, the correct date had been changed after the order was confirmed. Keeping those details separate helped the team explain the problem clearly and choose the right solution for each customer."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 120,
+      "reference": "Nikhil organised a reading group for neighbours who wanted to learn about astronomy. They began with the phases of the moon and simple maps of the night sky. On a clear evening, the group met outside with notebooks and a small telescope. Several people were surprised to discover how much they could observe without travelling far from home.",
+      "eager": {
+        "seconds": 20.0,
+        "peak": 0.351106196641922,
+        "rms": 0.05169124372173374,
+        "rms_dbfs": -25.731660366517385,
+        "dc_offset": 8.859299668984022e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.225,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6516558019822685,
+          "bak": 4.214749464168213,
+          "ovrl": 3.4429891820295624,
+          "windows": 11
+        },
+        "transcript": "Nikhil organized a reading group for neighbors who wanted to learn about astronomy. They began with the phases of the moon and simple maps of the night sky. On a clear evening, the group met outside with notebooks and a small telescope. Several people were surprised to discover how much they could observe without traveling far from home."
+      },
+      "triton": {
+        "seconds": 19.975,
+        "peak": 0.4105704426765442,
+        "rms": 0.059498382875601094,
+        "rms_dbfs": -24.509896758621288,
+        "dc_offset": 0.020050441846251488,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2132132132132132,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.5985152427874167,
+          "bak": 4.202582260192608,
+          "ovrl": 3.381971806573573,
+          "windows": 10
+        },
+        "transcript": "Nikhil organized a reading group for neighbors who wanted to learn about astronomy. They began with the phases of the moon and simple maps of the night sky. On a clear evening, the group met outside with notebooks and a small telescope. Several people were surprised to discover how much they could observe without traveling far from home."
+      },
+      "duration_delta_percent": -0.12499999999999734
+    },
+    {
+      "case": 121,
+      "reference": "A useful experiment should make its assumptions clear before any measurements begin. The same inputs should be used for each comparison, and failed attempts should be recorded alongside successful ones. Small differences can become misleading when the conditions change. Careful notes make it easier for another person to repeat the work and understand the result.",
+      "eager": {
+        "seconds": 23.8,
+        "peak": 0.4862333834171295,
+        "rms": 0.04067469521134002,
+        "rms_dbfs": -27.813513853761403,
+        "dc_offset": 9.529927410767414e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22436974789915967,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.768704182195956,
+          "bak": 4.215834096406453,
+          "ovrl": 3.564693197205717,
+          "windows": 14
+        },
+        "transcript": "A useful experiment should make its assumptions clear before any measurements begin. The same inputs should be used for each comparison, and failed attempts should be recorded alongside successful ones. Small differences can become misleading when the conditions change. Careful notes make it easier for another person to repeat the work and understand the"
+      },
+      "triton": {
+        "seconds": 23.825,
+        "peak": 0.40918853878974915,
+        "rms": 0.04744200890144443,
+        "rms_dbfs": -26.47673858666172,
+        "dc_offset": 0.017522472888231277,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.20889261744966442,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6306236384892956,
+          "bak": 4.182279775343702,
+          "ovrl": 3.397015875958703,
+          "windows": 14
+        },
+        "transcript": "A useful experiment should make its assumptions clear before any measurements begin. The same inputs should be used for each comparison, and failed attempts should be recorded alongside successful ones. Small differences can become misleading when the conditions change. Careful notes make it easier for another person to repeat the work and understand the"
+      },
+      "duration_delta_percent": 0.10504201680672232
+    },
+    {
+      "case": 122,
+      "reference": "The shop received thirty boxes in the morning and another thirteen after lunch. Two boxes contained damaged items, so the assistant set them aside for inspection. She counted the remaining stock, checked the delivery note, and called the supplier. By the end of the afternoon, the replacement order had been confirmed and the records were up to date.",
+      "eager": {
+        "seconds": 21.075,
+        "peak": 0.6016709804534912,
+        "rms": 0.052200322375332814,
+        "rms_dbfs": -25.646536298040647,
+        "dc_offset": 9.484908332524356e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.23529411764705882,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6900533742831487,
+          "bak": 4.209863043032649,
+          "ovrl": 3.4896321604828966,
+          "windows": 12
+        },
+        "transcript": "The shop received 30 boxes in the morning and another 13 after lunch. Two boxes contained damaged items, so the assistant set them aside for inspection. She counted the remaining stock, checked the delivery note, and called the supplier. By the end of the afternoon, the replacement order had been confirmed and the records were up to date."
+      },
+      "triton": {
+        "seconds": 21.075,
+        "peak": 0.5145842432975769,
+        "rms": 0.05977624092623793,
+        "rms_dbfs": -24.469427987447897,
+        "dc_offset": 0.01991925574839115,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22675521821631878,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6490120254852965,
+          "bak": 4.207640875825334,
+          "ovrl": 3.4393201144615753,
+          "windows": 12
+        },
+        "transcript": "The shop received 30 boxes in the morning and another 13 after lunch. Two boxes contained damaged items, so the assistant set them aside for inspection. She counted the remaining stock, checked the delivery note, and called the supplier. By the end of the afternoon, the replacement order had been confirmed and the records were up to date."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 123,
+      "reference": "As the storm approached, the caretakers closed the outer gates and checked the windows in every classroom. They moved the books away from the damp wall and placed a bucket beneath a small leak. The building stayed warm throughout the evening. When the rain finally stopped, they walked around the grounds to check for fallen branches.",
+      "eager": {
+        "seconds": 20.525,
+        "peak": 0.5229251980781555,
+        "rms": 0.04172474774802506,
+        "rms_dbfs": -27.59212560440483,
+        "dc_offset": 1.827711457735859e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.23758519961051608,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.783514832231856,
+          "bak": 4.225564120354254,
+          "ovrl": 3.587949480040749,
+          "windows": 11
+        },
+        "transcript": "As the storm approached, the caretakers closed the outer gates and checked the windows in every classroom. They moved the books away from the damp wall and placed a bucket beneath a small leak. The building stayed warm throughout the evening. When the rain finally stopped, they walked around the grounds to check for fallen branches."
+      },
+      "triton": {
+        "seconds": 20.525,
+        "peak": 0.4265636205673218,
+        "rms": 0.04854751420470952,
+        "rms_dbfs": -26.276660050368157,
+        "dc_offset": 0.018133200705051422,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22103213242453748,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6183116070425116,
+          "bak": 4.196501223238602,
+          "ovrl": 3.3920944519890868,
+          "windows": 11
+        },
+        "transcript": "As the storm approached, the caretakers closed the outer gates and checked the windows in every classroom. They moved the books away from the damp wall and placed a bucket beneath a small leak. The building stayed warm throughout the evening. When the rain finally stopped, they walked around the grounds to check for fallen branches."
+      },
+      "duration_delta_percent": 0.0
+    }
+  ]
+}

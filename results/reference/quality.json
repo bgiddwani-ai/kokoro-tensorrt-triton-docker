@@ -1,0 +1,528 @@
+{
+  "summary": {
+    "asr_model_revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "dnsmos_revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+    "dnsmos_model_sha256": "269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd",
+    "dnsmos_method": "P.835 regular calibration; 9.01 s windows, 1 s hop; repeat short clips; librosa soxr_hq 24-to-16 kHz",
+    "thresholds": {
+      "max_wer_delta": 0.0,
+      "max_cer_delta": 0.0,
+      "max_duration_delta_percent": 1.0,
+      "max_dnsmos_mean_ovrl_drop": 0.05
+    },
+    "eager_wer": 0.026143790849673203,
+    "triton_wer": 0.026143790849673203,
+    "eager_cer": 0.011308562197092083,
+    "triton_cer": 0.011308562197092083,
+    "wer_delta": 0.0,
+    "cer_delta": 0.0,
+    "max_abs_duration_delta_percent": 0.2865329512893977,
+    "eager_dnsmos": {
+      "sig": 3.680583619440188,
+      "bak": 4.2001364338069065,
+      "ovrl": 3.470651487319504
+    },
+    "triton_dnsmos": {
+      "sig": 3.619071300347091,
+      "bak": 4.199499660692829,
+      "ovrl": 3.405337695524411
+    },
+    "dnsmos_ovrl_delta": -0.06531379179509322,
+    "audio_checks_passed": true,
+    "passed": false
+  },
+  "cases": [
+    {
+      "case": 0,
+      "reference": "Hello, welcome to our voice assistant.",
+      "eager": {
+        "seconds": 2.875,
+        "peak": 0.37111005187034607,
+        "rms": 0.04641597059240556,
+        "rms_dbfs": -26.66665127391338,
+        "dc_offset": 1.3176163520256523e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3472222222222222,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.553746312726058,
+          "bak": 4.1339209485196005,
+          "ovrl": 3.3130835998568022,
+          "windows": 2
+        },
+        "transcript": "Hello, welcome to our voice assistant."
+      },
+      "triton": {
+        "seconds": 2.875,
+        "peak": 0.3825233578681946,
+        "rms": 0.05259847150530039,
+        "rms_dbfs": -25.58053752242283,
+        "dc_offset": 0.016127483919262886,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3402777777777778,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.5300056852021378,
+          "bak": 4.085239797644281,
+          "ovrl": 3.2561541569056978,
+          "windows": 2
+        },
+        "transcript": "Hello, welcome to our voice assistant."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 1,
+      "reference": "Please confirm your delivery address.",
+      "eager": {
+        "seconds": 3.075,
+        "peak": 0.389116495847702,
+        "rms": 0.04032599737309514,
+        "rms_dbfs": -27.888297650125324,
+        "dc_offset": 1.0408381058368832e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.33766233766233766,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.631012559824051,
+          "bak": 4.154616863603464,
+          "ovrl": 3.397419458365192,
+          "windows": 3
+        },
+        "transcript": "Please confirm your delivery address."
+      },
+      "triton": {
+        "seconds": 3.075,
+        "peak": 0.3779624104499817,
+        "rms": 0.04717712873318596,
+        "rms_dbfs": -26.525369888456957,
+        "dc_offset": 0.0160794910043478,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3181818181818182,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.498515602084035,
+          "bak": 4.181969008346717,
+          "ovrl": 3.279379752512773,
+          "windows": 3
+        },
+        "transcript": "Please confirm your delivery address."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 2,
+      "reference": "Your appointment is tomorrow at nine in the morning.",
+      "eager": {
+        "seconds": 3.1,
+        "peak": 0.3474145233631134,
+        "rms": 0.04501900442583445,
+        "rms_dbfs": -26.932082268961082,
+        "dc_offset": 1.4999664017523173e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3225806451612903,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.520611507840013,
+          "bak": 4.168854196014163,
+          "ovrl": 3.2836005621949753,
+          "windows": 3
+        },
+        "transcript": "Your appointment is tomorrow at 9 in the morning."
+      },
+      "triton": {
+        "seconds": 3.1,
+        "peak": 0.34236425161361694,
+        "rms": 0.05181046113070187,
+        "rms_dbfs": -25.71165084654554,
+        "dc_offset": 0.01805252581834793,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3032258064516129,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.4853929912852153,
+          "bak": 4.150325147348185,
+          "ovrl": 3.237213740554179,
+          "windows": 3
+        },
+        "transcript": "Your appointment is tomorrow at 9 in the morning."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 3,
+      "reference": "The train to London leaves in ten minutes.",
+      "eager": {
+        "seconds": 3.375,
+        "peak": 0.41240793466567993,
+        "rms": 0.03971974032395071,
+        "rms_dbfs": -28.019871989154446,
+        "dc_offset": 1.3580376617028378e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3668639053254438,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.5829287836024646,
+          "bak": 4.191778123965248,
+          "ovrl": 3.3922286392723,
+          "windows": 4
+        },
+        "transcript": "The train to London leaves in 10 minutes."
+      },
+      "triton": {
+        "seconds": 3.375,
+        "peak": 0.483569473028183,
+        "rms": 0.046480321981739944,
+        "rms_dbfs": -26.654617442643413,
+        "dc_offset": 0.01610378548502922,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.3609467455621302,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.5381199969591695,
+          "bak": 4.194323245847283,
+          "ovrl": 3.3362161046784737,
+          "windows": 4
+        },
+        "transcript": "The train to London leaves in 10 minutes."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 4,
+      "reference": "The weather forecast says that the morning will be clear, with a gentle breeze arriving from the coast by late afternoon.",
+      "eager": {
+        "seconds": 7.55,
+        "peak": 0.4892326593399048,
+        "rms": 0.04960687750199707,
+        "rms_dbfs": -26.08916217418489,
+        "dc_offset": 7.794086741341744e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.24603174603174602,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6976754280294704,
+          "bak": 4.2141962319894075,
+          "ovrl": 3.4852462518871405,
+          "windows": 6
+        },
+        "transcript": "The weather forecast says that the morning will be clear with a gentle breeze arriving from the coast by late afternoon."
+      },
+      "triton": {
+        "seconds": 7.55,
+        "peak": 0.4558224678039551,
+        "rms": 0.057154635454386184,
+        "rms_dbfs": -24.85897081871721,
+        "dc_offset": 0.019079990684986115,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.23544973544973544,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6789548808058607,
+          "bak": 4.216963704042105,
+          "ovrl": 3.4658480130489586,
+          "windows": 6
+        },
+        "transcript": "The weather forecast says that the morning will be clear, with a gentle breeze arriving from the coast by late afternoon."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 5,
+      "reference": "To reset your password, open the settings menu, select account security, and follow the instructions sent to your email address.",
+      "eager": {
+        "seconds": 9.075,
+        "peak": 0.45154449343681335,
+        "rms": 0.04299512022930162,
+        "rms_dbfs": -27.33161664549955,
+        "dc_offset": 2.2733463993063197e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2709251101321586,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.743121109308977,
+          "bak": 4.193574660556838,
+          "ovrl": 3.522028420276652,
+          "windows": 1
+        },
+        "transcript": "To reset your password, open the Settings menu, select Account Security, and follow the instructions sent to your email address."
+      },
+      "triton": {
+        "seconds": 9.075,
+        "peak": 0.44623008370399475,
+        "rms": 0.04944582616011734,
+        "rms_dbfs": -26.117407247011815,
+        "dc_offset": 0.01703338883817196,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2599118942731278,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6263082027051756,
+          "bak": 4.21092184578117,
+          "ovrl": 3.4085671640664215,
+          "windows": 1
+        },
+        "transcript": "To reset your password, open the Settings menu, select Account Security, and follow the instructions sent to your email address."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 6,
+      "reference": "Our new speech system helps people listen to articles, learn unfamiliar words, and interact with applications using a natural voice.",
+      "eager": {
+        "seconds": 8.725,
+        "peak": 0.5249865651130676,
+        "rms": 0.050517383072963204,
+        "rms_dbfs": -25.931183101529832,
+        "dc_offset": 1.820721990952734e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2402745995423341,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.814749022818545,
+          "bak": 4.268240531993174,
+          "ovrl": 3.6410738149511137,
+          "windows": 8
+        },
+        "transcript": "Our new speech system helps people listen to articles, learn unfamiliar words, and interact with applications using a natural voice."
+      },
+      "triton": {
+        "seconds": 8.7,
+        "peak": 0.4657208323478699,
+        "rms": 0.057941922731092686,
+        "rms_dbfs": -24.74014194735041,
+        "dc_offset": 0.019032852724194527,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22988505747126436,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.755894430750569,
+          "bak": 4.264731594624974,
+          "ovrl": 3.5776980977705204,
+          "windows": 8
+        },
+        "transcript": "Our new speech system helps people listen to articles, learn unfamiliar words, and interact with applications using a natural voice."
+      },
+      "duration_delta_percent": -0.2865329512893977
+    },
+    {
+      "case": 7,
+      "reference": "The museum opens at ten o'clock on weekdays. Children can enter free of charge, and guided tours begin every thirty minutes.",
+      "eager": {
+        "seconds": 9.175,
+        "peak": 0.5251558423042297,
+        "rms": 0.04151853856626674,
+        "rms_dbfs": -27.63515883718828,
+        "dc_offset": 1.5095090930117294e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.28322440087145967,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7303971933485403,
+          "bak": 4.227240370364502,
+          "ovrl": 3.5292887581124237,
+          "windows": 1
+        },
+        "transcript": "The museum opens at 10 o'clock on weekdays. Children can enter free of charge and guided tour begin every 30 minutes."
+      },
+      "triton": {
+        "seconds": 9.175,
+        "peak": 0.3678441345691681,
+        "rms": 0.04831791785746438,
+        "rms_dbfs": -26.31783577685148,
+        "dc_offset": 0.017594600096344948,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2701525054466231,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.601481465681504,
+          "bak": 4.196360594083413,
+          "ovrl": 3.3902355080620645,
+          "windows": 1
+        },
+        "transcript": "The museum opens at 10 o'clock on weekdays. Children can enter free of charge and guided tour begin every 30 minutes."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 8,
+      "reference": "On Saturday morning, Maya packed a small bag and set off towards the mountains. The road wound through quiet villages and fields of bright yellow flowers. After several hours, she reached a wooden bridge beside a clear stream, where she stopped to enjoy the view and share lunch with her friends.",
+      "eager": {
+        "seconds": 17.65,
+        "peak": 0.5635315775871277,
+        "rms": 0.051029228968413075,
+        "rms_dbfs": -25.84361987274135,
+        "dc_offset": 6.9168022491794545e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.21517553793884484,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7070736565336553,
+          "bak": 4.219357892357483,
+          "ovrl": 3.5058341128431785,
+          "windows": 8
+        },
+        "transcript": "On Saturday morning, Maya packed a small bag and set off towards the mountains. The road wound through quiet villages and fields of bright yellow flowers. After several hours, she reached a wooden bridge beside a clear stream, where she stopped to enjoy the view and share lunch with her friends."
+      },
+      "triton": {
+        "seconds": 17.65,
+        "peak": 0.4015910029411316,
+        "rms": 0.05880369695543079,
+        "rms_dbfs": -24.611907384303144,
+        "dc_offset": 0.019961398094892502,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.20385050962627407,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6450901571474326,
+          "bak": 4.217492165199994,
+          "ovrl": 3.4379684436139364,
+          "windows": 8
+        },
+        "transcript": "On Saturday morning, Maya packed a small bag and set off towards the mountains. The road wound through quiet villages and fields of bright yellow flowers. After several hours, she reached a wooden bridge beside a clear stream, where she stopped to enjoy the view and share lunch with her friends."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 9,
+      "reference": "A reliable voice assistant needs more than fast speech generation. It must pronounce words clearly, preserve the meaning of each sentence, and respond consistently when many people use it at the same time. Careful testing across short messages and longer passages helps reveal problems before a service reaches its customers.",
+      "eager": {
+        "seconds": 22.75,
+        "peak": 0.48461636900901794,
+        "rms": 0.04081582246593779,
+        "rms_dbfs": -27.783428955081263,
+        "dc_offset": 7.791838470438961e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2179261862917399,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7895435034258402,
+          "bak": 4.216608700839471,
+          "ovrl": 3.586529849700253,
+          "windows": 13
+        },
+        "transcript": "A reliable voice assistant needs more than fast speech generation. It must pronounce words clearly, preserve the meaning of each sentence, and respond consistently when many people use it at the same time. Careful testing across short messages and longer passages helps reveal problems before a service reaches its customers."
+      },
+      "triton": {
+        "seconds": 22.75,
+        "peak": 0.40365898609161377,
+        "rms": 0.04745514408351275,
+        "rms_dbfs": -26.474334073165558,
+        "dc_offset": 0.01748953014612198,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2056239015817223,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6866211750185545,
+          "bak": 4.227296469701463,
+          "ovrl": 3.485276647958126,
+          "windows": 13
+        },
+        "transcript": "A reliable voice assistant needs more than fast speech generation. It must pronounce words clearly, preserve the meaning of each sentence, and respond consistently when many people use it at the same time. Careful testing across short messages and longer passages helps reveal problems before a service reaches its customers."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 10,
+      "reference": "The library has announced a new programme for local students. Every Wednesday afternoon, volunteers will help children practise reading and discover books about science, history, and the natural world. Families are welcome to join the first session, meet the organisers, and suggest topics for future workshops.",
+      "eager": {
+        "seconds": 19.6,
+        "peak": 0.5444220900535583,
+        "rms": 0.05240965151935018,
+        "rms_dbfs": -25.6117745597075,
+        "dc_offset": 8.097428690234665e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22448979591836735,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6759953962801175,
+          "bak": 4.199266314535079,
+          "ovrl": 3.4778849739746263,
+          "windows": 10
+        },
+        "transcript": "The library has announced a new program for local students. Every Wednesday afternoon, volunteers will help children practice reading and discover books about science, history, and the natural world. Families are welcome to join the first session, meet the organizers, and suggest topics for future workshops."
+      },
+      "triton": {
+        "seconds": 19.6,
+        "peak": 0.5865108966827393,
+        "rms": 0.06008227366902038,
+        "rms_dbfs": -24.425072817273062,
+        "dc_offset": 0.019917696714401245,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.21122448979591837,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6767924827073903,
+          "bak": 4.21179188110397,
+          "ovrl": 3.479912994233261,
+          "windows": 10
+        },
+        "transcript": "The library has announced a new program for local students. Every Wednesday afternoon, volunteers will help children practice reading and discover books about science, history, and the natural world. Families are welcome to join the first session, meet the organizers, and suggest topics for future workshops."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 11,
+      "reference": "When the power returned, the team checked each computer and reviewed the records from the previous evening. Nothing important had been lost. They made fresh copies of the documents, called their colleagues to explain the delay, and agreed to finish the remaining work before the end of the day.",
+      "eager": {
+        "seconds": 18.7,
+        "peak": 0.5604838728904724,
+        "rms": 0.04321135563557103,
+        "rms_dbfs": -27.28804217397778,
+        "dc_offset": 1.8048531273962e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.25240641711229944,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7201489595445247,
+          "bak": 4.2139823709444375,
+          "ovrl": 3.513599406399396,
+          "windows": 9
+        },
+        "transcript": "When the power returned, the team checked each computer and reviewed the records from the previous evening. Nothing important had been lost. They made fresh copies of the documents, called their colleagues to explain the delay, and agreed to finish the remaining work before the end of the day."
+      },
+      "triton": {
+        "seconds": 18.7,
+        "peak": 0.5053688287734985,
+        "rms": 0.04954192424082871,
+        "rms_dbfs": -26.100542582801687,
+        "dc_offset": 0.017974521964788437,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.23422459893048128,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.705678533818051,
+          "bak": 4.236580474590394,
+          "ovrl": 3.509581722888521,
+          "windows": 9
+        },
+        "transcript": "When the power returned, the team checked each computer and reviewed the records from the previous evening. Nothing important had been lost. They made fresh copies of the documents, called their colleagues to explain the delay, and agreed to finish the remaining work before the end of the day."
+      },
+      "duration_delta_percent": 0.0
+    }
+  ]
+}
