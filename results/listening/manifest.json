@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "sample_rate": 24000,
+  "cases": [
+    {
+      "id": 200,
+      "length": "short",
+      "voice": "af_heart",
+      "title": "Everyday conversation",
+      "text": "Good morning! Your coffee is ready, and the weather looks lovely. Shall we take a short walk before breakfast?"
+    },
+    {
+      "id": 201,
+      "length": "medium",
+      "voice": "am_michael",
+      "title": "Numbers and directions",
+      "text": "The train leaves from platform seven at ten thirty. Please arrive fifteen minutes early, bring two bags, and keep your ticket ready for inspection."
+    },
+    {
+      "id": 202,
+      "length": "medium",
+      "voice": "af_heart",
+      "title": "Names and technical words",
+      "text": "Maya and Oliver are testing a speech synthesis system. The graphics processor runs the model, while the browser plays the resulting audio at twenty four thousand samples per second."
+    },
+    {
+      "id": 203,
+      "length": "medium",
+      "voice": "am_michael",
+      "title": "Questions and punctuation",
+      "text": "Did you hear that? I thought someone knocked on the door. Wait a moment, please. Yes, there it is again! Could you check who is outside?"
+    },
+    {
+      "id": 204,
+      "length": "long",
+      "voice": "af_heart",
+      "title": "Longer narration",
+      "text": "At the edge of the village, a narrow path followed the river through a quiet forest. Sunlight moved between the leaves, and small birds called from the branches above. Clara paused beside an old wooden bridge, listened to the flowing water, and smiled. She had nowhere urgent to be, so she decided to enjoy the journey, one unhurried step at a time."
+    }
+  ],
+  "preview_format": "PCM16 WAV, original gain, no denoising or resampling",
+  "preview_sha256": {
+    "200-served.wav": "d26f628c99a51085194403a3f6011ae289ff64cd216fc70ee5313953e80814bd",
+    "200-eager.wav": "3f7405bde6077005234a6fd6c0a63a68df04856f07fcf79479f0f20aa14c2082",
+    "201-served.wav": "634da4997801e6e7fb6e053713d2e8505ab0d46a248a7c1bebbd149ad631f6b9",
+    "201-eager.wav": "c42c5ec9d0b290a3cd12f46ad0dc866f4a62f7c22925e574e88d8e9f35f56cd3",
+    "202-served.wav": "7ab3b10697dcb95d8903579e3e9c9ba9072b160915883bf1dffab20a08382d59",
+    "202-eager.wav": "a96414555f43634bfc3f84f9eceba02f979e1cf1314f3e9710b6804651cabc0c",
+    "203-served.wav": "674d1f074f3e63d8dd47bd277ec2459e5cc457b7111bdb292ab196339bee4ded",
+    "203-eager.wav": "ccc4644873b8788e2810711fec6df6ddbbe198bd5d052a2beb80a77d1e46630e",
+    "204-served.wav": "8acc9ec4c55b74254626ba1ca12bfcc9e2de7002892f65f0f838f2f21e42867b",
+    "204-eager.wav": "efa657e94d114e04ce5f740937c4ad540e15fe3a0f50980f51a9639d1ef4e969"
+  },
+  "app_source_sha256": "440d6dd782a262da8db7b1aecade7fe839c1d8c5d443d087078a043a175b5f0b",
+  "source_configuration": "../configuration.json",
+  "human_listening_panel": false
+}

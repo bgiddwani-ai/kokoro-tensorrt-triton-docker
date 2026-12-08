@@ -1,0 +1,241 @@
+{
+  "summary": {
+    "asr_model_revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "dnsmos_revision": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+    "dnsmos_model_sha256": "269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd",
+    "dnsmos_method": "P.835 regular calibration; 9.01 s windows, 1 s hop; repeat short clips; librosa soxr_hq 24-to-16 kHz",
+    "thresholds": {
+      "max_wer_delta": 0.0,
+      "max_cer_delta": 0.0,
+      "max_duration_delta_percent": 1.0,
+      "max_dnsmos_mean_ovrl_drop": 0.05
+    },
+    "eager_wer": 0.04375,
+    "triton_wer": 0.04375,
+    "eager_cer": 0.04692737430167598,
+    "triton_cer": 0.04692737430167598,
+    "wer_delta": 0.0,
+    "cer_delta": 0.0,
+    "max_abs_duration_delta_percent": 0.23923444976075015,
+    "eager_dnsmos": {
+      "sig": 3.7218781661345473,
+      "bak": 4.225182372952664,
+      "ovrl": 3.527105370021588
+    },
+    "triton_dnsmos": {
+      "sig": 3.641417140402946,
+      "bak": 4.212531710346087,
+      "ovrl": 3.4320222516571364
+    },
+    "dnsmos_ovrl_delta": -0.09508311836445182,
+    "audio_checks_passed": true,
+    "passed": false
+  },
+  "cases": [
+    {
+      "case": 200,
+      "reference": "Good morning! Your coffee is ready, and the weather looks lovely. Shall we take a short walk before breakfast?",
+      "eager": {
+        "seconds": 6.5,
+        "peak": 0.38049429655075073,
+        "rms": 0.0518919888185936,
+        "rms_dbfs": -25.697993683272884,
+        "dc_offset": 6.915531230333727e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.27076923076923076,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6939343895032763,
+          "bak": 4.214147206225421,
+          "ovrl": 3.495940285124619,
+          "windows": 4
+        },
+        "transcript": "Good morning. Your coffee is ready and the weather looks lovely. Shall we take a short walk before breakfast?"
+      },
+      "triton": {
+        "seconds": 6.5,
+        "peak": 0.40938836336135864,
+        "rms": 0.05896741699367072,
+        "rms_dbfs": -24.587757912466422,
+        "dc_offset": 0.018533065915107727,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.26461538461538464,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.647165282156543,
+          "bak": 4.182774238866036,
+          "ovrl": 3.426810034411556,
+          "windows": 4
+        },
+        "transcript": "Good morning. Your coffee is ready and the weather looks lovely. Shall we take a short walk before breakfast?"
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 201,
+      "reference": "The train leaves from platform seven at ten thirty. Please arrive fifteen minutes early, bring two bags, and keep your ticket ready for inspection.",
+      "eager": {
+        "seconds": 10.45,
+        "peak": 0.3444116413593292,
+        "rms": 0.039845376248653704,
+        "rms_dbfs": -27.99244135798044,
+        "dc_offset": 1.8610791812534444e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2638623326959847,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.751895645642742,
+          "bak": 4.243864864949042,
+          "ovrl": 3.562215340409703,
+          "windows": 1
+        },
+        "transcript": "The train leaves from Platform 7 at 1030. Please arrive 15 minutes early, bring two bags, and keep your ticket ready for inspection."
+      },
+      "triton": {
+        "seconds": 10.425,
+        "peak": 0.37365132570266724,
+        "rms": 0.04666355168888908,
+        "rms_dbfs": -26.620444179176502,
+        "dc_offset": 0.017139209434390068,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.24521072796934865,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6202588721459517,
+          "bak": 4.222550375665946,
+          "ovrl": 3.4146258836328665,
+          "windows": 1
+        },
+        "transcript": "The train leaves from Platform 7 at 10.30. Please arrive 15 minutes early, bring two bags, and keep your ticket ready for inspection."
+      },
+      "duration_delta_percent": -0.23923444976075015
+    },
+    {
+      "case": 202,
+      "reference": "Maya and Oliver are testing a speech synthesis system. The graphics processor runs the model, while the browser plays the resulting audio at twenty four thousand samples per second.",
+      "eager": {
+        "seconds": 11.65,
+        "peak": 0.46451011300086975,
+        "rms": 0.0515078937875313,
+        "rms_dbfs": -25.762524170376963,
+        "dc_offset": 1.0811707397806458e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.23156089193825044,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.724418680180926,
+          "bak": 4.242309778128646,
+          "ovrl": 3.5468896933667207,
+          "windows": 2
+        },
+        "transcript": "Maya and Oliver are testing a speech synthesis system. The graphics processor runs the model, while the browser plays the resulting audio at 24,000 samples per second."
+      },
+      "triton": {
+        "seconds": 11.65,
+        "peak": 0.5182512402534485,
+        "rms": 0.05882581507245214,
+        "rms_dbfs": -24.608640933182137,
+        "dc_offset": 0.0193120576441288,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.21783876500857632,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6824378331170573,
+          "bak": 4.228887592398207,
+          "ovrl": 3.483460354624567,
+          "windows": 2
+        },
+        "transcript": "Maya and Oliver are testing a speech synthesis system. The graphics processor runs the model while the browser plays the resulting audio at 24,000 samples per second."
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 203,
+      "reference": "Did you hear that? I thought someone knocked on the door. Wait a moment, please. Yes, there it is again! Could you check who is outside?",
+      "eager": {
+        "seconds": 8.625,
+        "peak": 0.47154176235198975,
+        "rms": 0.04215564863342368,
+        "rms_dbfs": -27.502884479639846,
+        "dc_offset": 2.697944910323713e-05,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2986111111111111,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.731989366494695,
+          "bak": 4.196891114755927,
+          "ovrl": 3.511047914690355,
+          "windows": 8
+        },
+        "transcript": "Did you hear that? I thought someone knocked on the door. Wait a moment, please. Yes, there it is again. Could you check who is outside?"
+      },
+      "triton": {
+        "seconds": 8.625,
+        "peak": 0.38812655210494995,
+        "rms": 0.04909846195116398,
+        "rms_dbfs": -26.178642245762447,
+        "dc_offset": 0.01758163794875145,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.27546296296296297,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6036777676109333,
+          "bak": 4.20585686189492,
+          "ovrl": 3.3867870547991354,
+          "windows": 8
+        },
+        "transcript": "Did you hear that? I thought someone knocked on the door. Wait a moment, please. Yes, there it is again. Could you check who is outside?"
+      },
+      "duration_delta_percent": 0.0
+    },
+    {
+      "case": 204,
+      "reference": "At the edge of the village, a narrow path followed the river through a quiet forest. Sunlight moved between the leaves, and small birds called from the branches above. Clara paused beside an old wooden bridge, listened to the flowing water, and smiled. She had nowhere urgent to be, so she decided to enjoy the journey, one unhurried step at a time.",
+      "eager": {
+        "seconds": 21.5,
+        "peak": 0.5865317583084106,
+        "rms": 0.05263551876434718,
+        "rms_dbfs": -25.57442184789709,
+        "dc_offset": 6.744275651726639e-06,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.22325581395348837,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.7071527488510956,
+          "bak": 4.2286989007042814,
+          "ovrl": 3.5194336165165425,
+          "windows": 12
+        },
+        "transcript": "At the edge of the village, a narrow path followed the river through a quiet forest. Sunlight moved between the leaves, and small birds called from the branches above. Clara paused beside an old wooden bridge, listened to the flowing water, and smiled. She had nowhere urgent to be, so she decided to enjoy the journey one unhurried step at a time."
+      },
+      "triton": {
+        "seconds": 21.5,
+        "peak": 0.45709851384162903,
+        "rms": 0.060423166229982436,
+        "rms_dbfs": -24.37593042065181,
+        "dc_offset": 0.020095989108085632,
+        "clipped_sample_fraction": 0.0,
+        "silent_frame_fraction": 0.2111627906976744,
+        "all_finite": true,
+        "sample_rate": 24000,
+        "dnsmos": {
+          "sig": 3.6535459469842433,
+          "bak": 4.222589482905328,
+          "ovrl": 3.4484279308175534,
+          "windows": 12
+        },
+        "transcript": "At the edge of the village, a narrow path followed the river through a quiet forest. Sunlight moved between the leaves, and small birds called from the branches above. Clara paused beside an old wooden bridge, listened to the flowing water, and smiled. She had nowhere urgent to be, so she decided to enjoy the journey, one unhurried step at a time."
+      },
+      "duration_delta_percent": 0.0
+    }
+  ]
+}

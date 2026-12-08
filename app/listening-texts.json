@@ -1,0 +1,7 @@
+[
+  {"id": 200, "length": "short", "voice": "af_heart", "title": "Everyday conversation", "text": "Good morning! Your coffee is ready, and the weather looks lovely. Shall we take a short walk before breakfast?"},
+  {"id": 201, "length": "medium", "voice": "am_michael", "title": "Numbers and directions", "text": "The train leaves from platform seven at ten thirty. Please arrive fifteen minutes early, bring two bags, and keep your ticket ready for inspection."},
+  {"id": 202, "length": "medium", "voice": "af_heart", "title": "Names and technical words", "text": "Maya and Oliver are testing a speech synthesis system. The graphics processor runs the model, while the browser plays the resulting audio at twenty four thousand samples per second."},
+  {"id": 203, "length": "medium", "voice": "am_michael", "title": "Questions and punctuation", "text": "Did you hear that? I thought someone knocked on the door. Wait a moment, please. Yes, there it is again! Could you check who is outside?"},
+  {"id": 204, "length": "long", "voice": "af_heart", "title": "Longer narration", "text": "At the edge of the village, a narrow path followed the river through a quiet forest. Sunlight moved between the leaves, and small birds called from the branches above. Clara paused beside an old wooden bridge, listened to the flowing water, and smiled. She had nowhere urgent to be, so she decided to enjoy the journey, one unhurried step at a time."}
+]

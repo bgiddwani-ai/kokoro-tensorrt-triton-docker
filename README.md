@@ -20,7 +20,7 @@ docker build --platform linux/amd64 -t kokoro:local .
 docker volume create kokoro-data
 docker run -d --name kokoro --gpus '"device=0"' --shm-size=1g \
   --memory=12g --cpus=4 \
-  -p 127.0.0.1:8000:8000 -p 127.0.0.1:8001:8001 \
+  -p 127.0.0.1:8000:8000 -p 127.0.0.1:8001:8001 -p 7860:7860 \
   -v kokoro-data:/data kokoro:local
 ```
 
@@ -76,6 +76,20 @@ Combined quality gates: reference: FAIL, heldout: FAIL. The report separates the
 Eager model timing starts with GPU tensors; hybrid includes input marshalling. All timings end at complete host audio. Engines were warm; performance varies by hardware. Infrastructure/device identifiers are omitted.
 
 Accuracy gates are declared before scoring: signed served-minus-eager WER/CER deltas ≤ 0, maximum absolute duration change ≤ 1%, mean DNSMOS OVRL drop ≤ 0.05, finite nonempty 24 kHz mono audio, no samples at or above full scale, RMS above −60 dBFS, and fewer than 90% silent 20 ms frames (threshold −50 dBFS). DNSMOS is a prediction developed for noise-suppression assessment; it is not a human listening score or proof of naturalness, speaker identity, or prosody. See [NOTICE](NOTICE) for the pinned upstream scorer and attribution.
+
+## Listen in Gradio (optional)
+
+Prepare five fresh eager/optimized pairs, score them, then start the listening page:
+
+```bash
+docker exec kokoro python3 -m kokoro_triton.listening prepare
+docker exec kokoro bash -c 'python3 -m venv --system-site-packages /data/gradio-env && /data/gradio-env/bin/pip install -r /app/gradio-requirements.txt'
+docker exec -d kokoro bash -c '/data/gradio-env/bin/python -m kokoro_triton.listening serve > /data/listening/gradio.log 2>&1'
+```
+
+Open `http://<GPU_HOST>:7860` (or `http://localhost:7860` on the host). The page has five paired audio players, ASR transcripts, quality results, and custom text generation with two voices. Preparation temporarily unloads the served model; run it before opening the page. Preview WAVs are PCM16 at 24 kHz with no gain adjustment or denoising. Raw FLOAT WAVs and quality JSON remain in `/data/listening`. A failed quality gate is shown on the page and does not prevent listening. After restarting the container, repeat the final command to restart Gradio.
+
+The [offline five-pair listening report](results/listening_report.html) contains our new samples and their transcripts. On these five passages, both backends scored **4.375% WER** and **4.693% CER** with identical normalized ASR text. The remaining errors reflect written-number formatting, such as “seven” versus “7”. Signal checks passed, including zero clipped samples. DNSMOS OVRL decreased from **3.5271 to 3.4320** (−0.0951), so the combined quality gate remains **FAIL**. These automatic checks show no additional transcription errors from optimization; they do not establish freedom from audible distortion. [Raw quality results](results/listening/quality.json) · [Prompts and preview checksums](results/listening/manifest.json).
 
 ## Stop
 
