@@ -1,0 +1,7 @@
+.git
+.github
+results
+benchmark-output
+accuracy-output
+**/__pycache__
+.ruff_cache

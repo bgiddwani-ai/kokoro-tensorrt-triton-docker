@@ -1,0 +1,66 @@
+# Kokoro: TensorRT + Triton in Docker
+
+**Build one image. Start one container. Run one benchmark command.**
+
+This serves 24 kHz speech with TensorRT subgraphs, CUDA/cuDNN LSTMs, two Triton workers and MPS. It also contains the eager baseline, load client, Whisper WER/CER scorer and DNSMOS P.835 audio-quality checks.
+
+You need a Linux x86_64 GPU host, Docker with NVIDIA Container Toolkit, a driver compatible with CUDA 12.8, one dedicated full NVIDIA GPU (compute capability 7.5+), at least four CPU cores, 16 GB host RAM and about 60 GB free disk. All paths below are container paths, Docker volume names, or relative to your checkout.
+
+## 1. Build
+
+```bash
+git clone https://github.com/bgiddwani-ai/kokoro-tensorrt-triton-docker.git
+cd kokoro-tensorrt-triton-docker
+docker build --platform linux/amd64 -t kokoro:local .
+```
+
+## 2. Run
+
+```bash
+docker volume create kokoro-data
+docker run -d --name kokoro --gpus '"device=0"' --shm-size=1g \
+  --memory=12g --cpus=4 \
+  -p 127.0.0.1:8000:8000 -p 127.0.0.1:8001:8001 \
+  -v kokoro-data:/data kokoro:local
+```
+
+Choose the GPU index in `device=0`. The first startup downloads pinned public models and builds device-specific engines; allow several minutes. Watch `docker logs -f kokoro`. Continue when `docker inspect --format '{{.State.Health.Status}}' kokoro` reports `healthy`.
+
+Generate a WAV:
+
+```bash
+docker exec kokoro python3 -m kokoro_triton.client \
+  --text "Hello! The speech service is ready." --out /data/hello.wav
+docker cp kokoro:/data/hello.wav ./hello.wav
+```
+
+## 3. Test performance and accuracy
+
+```bash
+docker exec kokoro python3 -m kokoro_triton.run_benchmarks
+docker cp kokoro:/data/benchmark ./benchmark-output
+```
+
+Run without production traffic: the runner temporarily unloads the model for isolated eager/hybrid measurements, then reloads it for the serving tests. It tests 12 fixed English passages and two voices, concurrency 1/2/4/8/16/32, a 30-second sustained run at concurrency 4, matched WER/CER, signal integrity, and DNSMOS estimates. JSON and all paired WAVs are copied out.
+
+For the additional 24 passages in our report:
+
+```bash
+docker exec kokoro python3 -m kokoro_triton.run_benchmarks \
+  --corpus /app/accuracy-texts.json --out /data/accuracy-heldout
+docker cp kokoro:/data/accuracy-heldout ./accuracy-output
+```
+
+## Measured results
+
+Fresh direct-container measurements and an offline HTML report will be recorded here after the run. No previous deployment measurements are used as Docker results.
+
+Accuracy gates are declared before scoring: signed served-minus-eager WER/CER deltas ≤ 0, maximum absolute duration change ≤ 1%, mean DNSMOS OVRL drop ≤ 0.05, finite nonempty 24 kHz mono audio, no samples at or above full scale, RMS above −60 dBFS, and fewer than 90% silent 20 ms frames (threshold −50 dBFS). DNSMOS is a prediction developed for noise-suppression assessment; it is not a human listening score or proof of naturalness, speaker identity, or prosody. See [NOTICE](NOTICE) for the pinned upstream scorer and attribution.
+
+## Stop
+
+```bash
+docker stop kokoro
+```
+
+The named volume retains models, engines, and results. To start the same container again, run `docker start kokoro`. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

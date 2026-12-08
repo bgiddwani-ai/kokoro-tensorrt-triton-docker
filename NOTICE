@@ -1,0 +1,26 @@
+Kokoro TensorRT / Triton container integration
+
+Integration source is provided under the Apache License, Version 2.0.
+Public upstream models are obtained at runtime:
+  https://huggingface.co/hexgrad/Kokoro-82M
+  https://huggingface.co/nvidia/kokoro-82M-onnx-opt
+  https://huggingface.co/Systran/faster-whisper-small.en
+
+The DNSMOS P.835 quality scorer adapts the regular, non-personalized
+calibration and windowing from Microsoft DNS-Challenge, revision
+785ab12275d5cf9341c5e946b0eee9f8825ece3b:
+  https://github.com/microsoft/DNS-Challenge/tree/785ab12275d5cf9341c5e946b0eee9f8825ece3b/DNSMOS
+Copyright Microsoft Corporation. The upstream repository is licensed
+under Creative Commons Attribution 4.0 International:
+  https://github.com/microsoft/DNS-Challenge/blob/785ab12275d5cf9341c5e946b0eee9f8825ece3b/LICENSE
+The implementation here scores only P.835 SIG/BAK/OVRL; it omits the
+upstream P.808 model and CLI, uses current librosa resampling syntax,
+fixes CPU threading, validates outputs, and adds paired summaries.
+DNSMOS weights are downloaded at runtime and verified by SHA-256.
+Reference: Reddy, Gopal and Cutler, DNSMOS P.835, ICASSP 2022.
+  https://arxiv.org/abs/2110.01763
+
+Preserve applicable upstream licenses and notices. The preparation step
+saves the NVIDIA model LICENSE beside generated models. Model weights,
+TensorRT engines and third-party container images are not distributed.
+Dependencies and NVIDIA containers retain their respective licenses.
